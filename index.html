@@ -1,0 +1,826 @@
+<!doctype html><html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta property="og:title" content="Nəzrin Əliyeva · Qrafik dizayner"><meta property="og:description" content="Sosial media, loqo, video və AI. Portfolio."><meta property="og:image" content="thumb.jpg"><meta name="theme-color" content="#131313"><style>body{margin:0}</style></head><body><title>Nəzrin Əliyeva Portfolio</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Nəzrin Əliyeva - qrafik dizayner. Sosial media, brend vizualları və kampaniyalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;800&family=Onest:wght@400;500;600&family=Barlow+Condensed:wght@700;800&display=swap">
+<style>
+/* Layout: neutral studio frame + full-bleed brand chapters, each client shown in its own colours and in the formats it actually lives in (feed, story, carousel, deck, print). */
+:root{
+  --bg:#EEEEF2; --paper:#FFFFFF; --fg:#121218; --muted:#5E5E6E; --line:#D5D5DE; --accent:#3B2BFF; --accent-ink:#FFFFFF; --ink2:#141418; --paper2:#F1F0EC;
+  --display:"Unbounded","Arial Black",system-ui,sans-serif;
+  --body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:max(16px,env(safe-area-inset-left,0px));
+  --gutr:max(16px,env(safe-area-inset-right,0px));
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F0F14;--paper:#18181F;--fg:#EDEDF3;--muted:#9A9AAC;--line:#2A2A35;--accent:#7B6FFF;--accent-ink:#0F0F14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F0F14;--paper:#18181F;--fg:#EDEDF3;--muted:#9A9AAC;--line:#2A2A35;--accent:#7B6FFF;--accent-ink:#0F0F14;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;font-weight:700}
+
+/* intro: big animated PORTFOLIO + halftone field (fixed dark look, both themes) */
+.intro{background:#131313;color:#F6F4F1;padding-block:clamp(18px,3vw,34px) 26px;overflow:hidden}
+.pf{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:.8;letter-spacing:-.005em;white-space:nowrap;margin:0;text-transform:uppercase;font-size:22vw;display:block;width:max-content;max-width:none}
+.pf .ch{display:inline-block;overflow:hidden;padding-top:.05em;vertical-align:top;cursor:default}
+.pf .ch>span{display:inline-block;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms + 120ms);transition:color .3s,-webkit-text-stroke-color .3s}
+.pf .ch.o>span,.pf .ch:hover>span{color:transparent;-webkit-text-stroke:.022em #F6F4F1}
+@keyframes rise{from{transform:translateY(108%)}}
+#dots{display:block;width:100%;height:clamp(230px,40vh,440px);margin-top:clamp(12px,2vw,26px);cursor:crosshair;touch-action:pan-y}
+.intro-foot{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:18px;color:#BDBBB6}
+.intro-foot b{color:#F6F4F1;font-weight:600}
+.cue{color:#F6F4F1;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:1px solid #F6F4F1;border-radius:999px;padding:8px 14px}
+.cue i{font-style:normal;display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.cue:hover{background:#F6F4F1;color:#131313}
+/* section views */
+.viewbar{padding-block:28px 10px;border-bottom:1px solid var(--line)}
+.vb-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.back{font-weight:600;text-decoration:none;font-size:14px;margin-right:auto}
+.back:hover{color:var(--accent)}
+.vtabs{display:flex;flex-wrap:wrap;gap:8px}
+.vtabs a[aria-current="page"]{background:var(--fg);color:var(--bg)}
+.vh{padding-block:34px 18px}
+.vh h1{font-size:clamp(44px,9vw,132px);letter-spacing:-.05em;line-height:.9;font-weight:800}
+.vh p{color:var(--muted);max-width:52ch;margin:16px 0 0;font-size:17px}
+.next-case{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;text-decoration:none;border-top:1px solid color-mix(in srgb,var(--ci) 25%,transparent);padding-top:28px}
+.next-case span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.next-case b{font-family:var(--display);font-size:clamp(26px,4vw,52px);letter-spacing:-.04em;font-weight:700;transition:color .25s}
+.next-case:hover b{color:var(--ca)}
+body[data-page="sosial-media"] #isler .sec-head{display:none}
+.nav nav a[aria-current="page"]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.posts{padding-block:20px 100px}
+.pfilter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pfilter button{cursor:pointer;background:transparent}
+.pfilter button::after{content:none}
+.pfilter button b{font-weight:500;opacity:.55;margin-left:4px;font-variant-numeric:tabular-nums}
+.pfilter button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:var(--display);font-weight:800;font-size:15px;text-decoration:none;letter-spacing:-.01em}
+.logo sup{font-weight:300;font-size:9px;margin-left:2px}
+.nav nav{margin-left:auto;display:flex;gap:22px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;opacity:.75}.nav nav a:hover{opacity:1}
+.avail{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1DB954;box-shadow:0 0 0 4px color-mix(in srgb,#1DB954 25%,transparent);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px transparent}}
+@media (max-width:720px){.avail{display:none}.nav nav{gap:14px;font-size:13px}}
+
+/* hero */
+.hero{padding-block:56px 40px;overflow-x:clip}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(48px,9.2vw,138px);line-height:.88;letter-spacing:-.045em;font-weight:800}
+.hero h1 .l2{display:block;font-weight:300;letter-spacing:-.035em;color:var(--fg);background:linear-gradient(100deg,var(--fg) 0 55%,var(--accent) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.06em}
+.hero h1 .l2 .dot{-webkit-text-fill-color:var(--accent)}
+.hero h1 .dot{color:var(--accent);-webkit-text-stroke:0}
+.role{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.chip{border:1px solid var(--fg);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:background .25s,color .25s,transform .25s}
+.chip:hover{background:var(--fg);color:var(--bg);transform:translateY(-2px)}
+.chip.fill:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip::after{content:"↗";font-size:.85em;opacity:.7}
+.chip.fill{background:var(--fg);color:var(--bg)}
+.lede{max-width:52ch;font-size:clamp(17px,1.6vw,20px);margin-top:26px;color:var(--muted)}
+.lede b{color:var(--fg);font-weight:600}
+.fan{position:relative;height:clamp(360px,44vw,560px)}
+.fan .card{position:absolute;left:50%;top:50%;width:clamp(150px,17vw,230px);aspect-ratio:4/5;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px -18px rgba(10,10,30,.45),0 2px 6px rgba(0,0,0,.12);
+  transform:translate(-50%,-50%) rotate(var(--r0)) ;transition:transform .9s cubic-bezier(.2,.8,.2,1);cursor:zoom-in;background:var(--paper)}
+.fan .card img{width:100%;height:100%;object-fit:cover}
+.fan.open .card{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r))}
+.fan .card:hover{z-index:20!important;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y) - 14px)) rotate(0deg) scale(1.06)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--fg);margin-top:48px}
+.stats div{padding:18px 18px 0 0}
+.stats b{display:block;font-family:var(--display);font-size:clamp(28px,3.6vw,48px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.stats span{font-size:13px;color:var(--muted)}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.fan{height:400px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding-block:16px;background:var(--paper)}
+.marquee .track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite;font-family:var(--display);font-weight:500;font-size:clamp(20px,2.4vw,30px);letter-spacing:-.02em;white-space:nowrap}
+.marquee .track span{display:flex;align-items:center;gap:48px}
+.marquee .track span::after{content:"✳";color:var(--accent);font-size:.7em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* index */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding-block:80px 24px}
+.sec-head h2{font-size:clamp(34px,5vw,68px);letter-spacing:-.04em;line-height:.95}
+.sec-head p{max-width:40ch;color:var(--muted);margin:0}
+.index{list-style:none;margin:0;padding:0;border-top:1px solid var(--fg)}
+.index a{display:grid;grid-template-columns:56px minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.4fr) 80px;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .35s,background .35s}
+.index a:hover{padding-left:14px;background:var(--paper)}
+.index .n{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.index .t{font-family:var(--display);font-size:clamp(20px,2.4vw,32px);font-weight:500;letter-spacing:-.03em}
+.index .s,.index .d{font-size:14px;color:var(--muted)}
+.index .y{font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+.index .sw{display:inline-flex;gap:3px;margin-left:10px;vertical-align:middle}
+.index .sw i{width:10px;height:10px;border-radius:50%}
+@media (max-width:860px){.index a{grid-template-columns:36px minmax(0,1fr) 60px}.index .s,.index .d{display:none}}
+.peek{position:fixed;left:0;top:0;width:220px;aspect-ratio:4/5;border-radius:10px;overflow:hidden;pointer-events:none;z-index:70;opacity:0;transform:translate(-50%,-50%) scale(.8) rotate(-4deg);transition:opacity .2s,transform .25s;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-4deg)}
+.peek img{width:100%;height:100%;object-fit:cover}
+@media (hover:none){.peek{display:none}}
+
+/* case chapters */
+.case{background:var(--cb);color:var(--ci);padding-block:96px 104px;margin-top:0;position:relative}
+.case + .case{border-top:1px solid color-mix(in srgb,var(--ci) 12%,transparent)}
+.case .wrap{display:grid;gap:72px}
+.c-head{display:grid;grid-template-columns:1fr;gap:36px}
+.c-info{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:40px;align-items:start}
+.c-info .meta,.c-info .pal{margin-top:0}
+@media (max-width:1000px){.c-info{grid-template-columns:1fr;gap:24px}}
+.c-head .num{font-family:var(--display);font-size:13px;font-weight:500;color:var(--ca);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+
+.c-head h2{font-size:clamp(44px,8vw,120px);line-height:.88;letter-spacing:-.05em;font-weight:800}
+.c-head .brief{font-size:17px;max-width:54ch;opacity:.86;margin:0}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:28px;font-size:14px}
+.meta dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
+.meta dd{margin:0;font-weight:500}
+.pal{display:flex;gap:8px;margin-top:26px;flex-wrap:wrap}
+.pal div{display:flex;flex-direction:column;gap:6px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;opacity:.9;font-variant-numeric:tabular-nums}
+.pal i{width:54px;height:54px;border-radius:50%;border:1px solid color-mix(in srgb,var(--ci) 18%,transparent)}
+@media (max-width:860px){.c-head{grid-template-columns:1fr;gap:24px}}
+.blk{display:grid;gap:22px}
+.blk-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid color-mix(in srgb,var(--ci) 22%,transparent);padding-bottom:12px}
+.blk-h h3{font-size:clamp(18px,2vw,24px);font-weight:500;letter-spacing:-.02em}
+.blk-h span{font-size:13px;opacity:.65}
+.zoom{cursor:zoom-in}
+
+/* phone */
+.phone{--w:300px;width:var(--w);max-width:100%;aspect-ratio:9/19.2;border-radius:calc(var(--w)*.15);background:#0B0B0E;padding:calc(var(--w)*.032);box-shadow:0 40px 80px -30px rgba(0,0,0,.55),inset 0 0 0 1.5px #3a3a42;position:relative;flex:none}
+.phone .scr{width:100%;height:100%;border-radius:calc(var(--w)*.12);overflow:hidden;background:#fff;position:relative;color:#111}
+.phone .scr::before{content:"";position:absolute;top:calc(var(--w)*.03);left:50%;transform:translateX(-50%);width:32%;height:calc(var(--w)*.085);background:#0B0B0E;border-radius:999px;z-index:5}
+
+/* feed */
+.feed{display:grid;grid-template-columns:auto minmax(0,1fr);gap:56px;align-items:center}
+.igshot{height:100%;overflow-y:auto;scrollbar-width:none;padding-top:calc(var(--w)*.13);background:#fff}
+.igshot::-webkit-scrollbar{display:none}
+.igshot img{width:100%;height:auto}
+.feed-note{grid-column:1/-1;margin:0 0 4px;font-size:15px;opacity:.75;max-width:46ch}
+.ig{height:100%;overflow-y:auto;scrollbar-width:none;font-family:var(--body);font-size:11px}
+.ig::-webkit-scrollbar{display:none}
+.ig .top{padding:46px 14px 10px;display:flex;align-items:center;gap:12px}
+.ig .av{width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:18px;color:#fff;background:var(--ca);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ca)}
+.ig .who b{display:block;font-size:13px}
+.ig .who span{color:#666}
+.ig .bio{padding:0 14px 10px;color:#333;line-height:1.35}
+.ig .tabs{display:flex;border-top:1px solid #eee}
+.ig .tabs i{flex:1;height:30px;display:grid;place-items:center;font-style:normal;color:#999;font-size:10px;letter-spacing:.1em}
+.ig .tabs i:first-child{color:#111;box-shadow:inset 0 -1.5px #111}
+.ig .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px}
+.ig .grid img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.feed-side{max-width:620px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.feed-side figure{margin:0}
+.feed-side img{border-radius:8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.45);width:100%}
+.feed-side figure:nth-of-type(2){transform:translateY(40px)}
+@media (max-width:860px){.feed{grid-template-columns:1fr;justify-items:center}.feed-side{width:100%}.phone{--w:min(300px,78vw)}}
+
+/* stories */
+.stories{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 30px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.stories .phone{--w:220px;scroll-snap-align:start}
+.stories .scr img{width:100%;height:100%;object-fit:cover}
+.bars{position:absolute;top:calc(var(--w)*.15);left:10px;right:10px;display:flex;gap:3px;z-index:6}
+.bars i{flex:1;height:2px;background:rgba(255,255,255,.45);border-radius:2px;overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:0;background:#fff;animation:bar 5s linear infinite}
+@keyframes bar{to{width:100%}}
+
+/* carousel strip */
+.strip{overflow-x:auto;border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);scrollbar-width:thin;scroll-snap-type:x mandatory}
+.strip .row{display:flex;width:max-content}
+.strip img{height:clamp(300px,42vw,520px);width:auto;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+.hint{display:flex;justify-content:space-between;font-size:13px;opacity:.7}
+
+/* masonry wall */
+.wall{columns:4 220px;column-gap:16px}
+.wall figure{margin:0 0 16px;break-inside:avoid;border-radius:8px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;box-shadow:0 10px 30px -18px rgba(0,0,0,.45)}
+.wall figure:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 26px 50px -22px rgba(0,0,0,.6)}
+.wall img{width:100%}
+.wall.cols3{columns:3 240px}
+
+/* dark sub-panel */
+.panel{background:var(--pb,#07110D);color:var(--pi,#E8F6EF);border-radius:20px;padding:clamp(20px,3.5vw,44px);display:grid;gap:22px}
+.panel .blk-h{border-color:color-mix(in srgb,var(--pi,#fff) 20%,transparent)}
+.sq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sq img{border-radius:6px;width:100%}
+@media (max-width:640px){.sq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* compare */
+.cmp-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media (max-width:900px){.cmp-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cmp{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 20px 40px -22px rgba(0,0,0,.5);--p:50%}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.2);pointer-events:none}
+.cmp .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:15px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .tag{position:absolute;bottom:8px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 7px;border-radius:4px;pointer-events:none}
+.cmp .tag.l{left:8px}.cmp .tag.r{right:8px}
+
+/* lang tabs */
+.tabsw{display:flex;gap:6px}
+.tabsw button{border:1px solid color-mix(in srgb,var(--ci) 40%,transparent);background:transparent;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;letter-spacing:.06em}
+.tabsw button[aria-pressed="true"]{background:var(--ca);border-color:var(--ca);color:var(--cb)}
+
+/* laptop deck */
+.laptop{max-width:900px;margin:0 auto;width:100%}
+.lid{background:#0d0d10;border-radius:18px 18px 4px 4px;padding:2.2% 2.2% 3%;box-shadow:inset 0 0 0 1.5px #34343c}
+.lid .scr{aspect-ratio:16/9;overflow:hidden;background:#000;position:relative}
+.lid .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.lid .scr img.on{opacity:1}
+.base{height:16px;background:linear-gradient(#cfd0d6,#9a9ba3);border-radius:0 0 16px 16px;margin:0 -6%;position:relative}
+.base::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:16%;height:6px;background:#8a8b92;border-radius:0 0 8px 8px}
+.deck-ctl{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:22px}
+.deck-ctl button{width:40px;height:40px;border-radius:50%;border:1px solid currentColor;background:transparent;cursor:pointer}
+.deck-ctl .dots{display:flex;gap:6px}
+.deck-ctl .dots i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.3}
+.deck-ctl .dots i.on{opacity:1}
+
+/* desk / stationery */
+.desk{position:relative;background:var(--deskbg,#DDE7E2);border-radius:20px;min-height:clamp(380px,46vw,560px);overflow:hidden}
+.desk .sheet{position:absolute;box-shadow:0 30px 50px -24px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.08);border-radius:2px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.desk .sheet:hover{transform:rotate(0) translateY(-8px)!important;z-index:9}
+@media (max-width:700px){.desk{min-height:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}.desk .sheet{position:static;width:100%!important;transform:none!important}}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.photos img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:640px){.photos{grid-template-columns:1fr}}
+
+/* icons */
+.icons{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;background:#fff;border-radius:18px;padding:18px}
+.icons div{aspect-ratio:1;overflow:hidden;border-radius:12px;background:#fafafa}
+.icons img{width:100%;height:100%;object-fit:cover;transform:scale(1.5)}
+@media (max-width:760px){.icons{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* plans */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.logo-tile{border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+
+/* logos */
+.logos{background:var(--ink2);color:var(--paper2);padding-block:100px 110px}
+.logos .wrap{display:grid;gap:80px}
+.lg-proj{display:grid;gap:22px}
+.lg-proj .blk-h{border-color:color-mix(in srgb,var(--paper2) 22%,transparent)}
+.lg-grid{display:grid;gap:14px;grid-template-columns:repeat(6,minmax(0,1fr))}
+.lg-grid figure{margin:0;border-radius:10px;overflow:hidden;background:#fff;grid-column:span 2;aspect-ratio:1}
+.lg-grid figure.w3{grid-column:span 3;aspect-ratio:3/2}.lg-grid figure.w6{grid-column:span 6;aspect-ratio:auto}.lg-grid figure.w4{grid-column:span 4;aspect-ratio:auto}
+.lg-grid img{width:100%;height:100%;object-fit:cover}
+.lg-grid figure.fit img{object-fit:contain;background:#fff;padding:6%}
+@media (max-width:760px){.lg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lg-grid figure,.lg-grid figure.w3{grid-column:span 1}.lg-grid figure.w4,.lg-grid figure.w6{grid-column:span 2}}
+.lg-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.lg-head h2{font-size:clamp(40px,7vw,104px);letter-spacing:-.05em;line-height:.9;font-weight:800}
+.lg-head p{max-width:46ch;opacity:.75;margin:0}
+/* video */
+.vids{padding-block:100px 40px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:34px 22px;margin-top:8px}
+.vcard{display:grid;gap:12px;justify-items:center;text-align:center}
+.vcard .phone{--w:210px}
+.vcard video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.vcard video.contain{object-fit:contain}
+.vcard b{font-family:var(--display);font-weight:500;font-size:15px;letter-spacing:-.01em}
+.vcard span{font-size:13px;color:var(--muted)}
+.vcard .ai{display:inline-block;background:var(--accent);color:var(--accent-ink);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:3px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.snd{position:absolute;right:10px;bottom:12px;z-index:6;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;cursor:pointer;font-size:14px}
+@media (max-width:520px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.vcard .phone{--w:min(170px,42vw)}.logo{font-size:12px}.nav nav{gap:10px;font-size:12px}}
+.ai-box{background:var(--paper);border-radius:16px;padding:22px;display:grid;gap:14px}
+.ai-box p{margin:0;color:var(--muted)}
+/* about */
+.about{padding-block:110px 40px}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:64px}
+.about h2{font-size:clamp(34px,5vw,68px);letter-spacing:-.04em;line-height:.95}
+.about .big{font-size:clamp(20px,2.1vw,27px);line-height:1.4;letter-spacing:-.01em;margin:0 0 28px}
+.about .big em{font-style:normal;color:var(--accent)}
+.cv{display:grid;gap:44px}
+.cv h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--muted);font-weight:600}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl b{font-weight:600}
+.tl small{display:block;color:var(--muted);font-size:13px}
+.tl p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:36px}.tl li{grid-template-columns:1fr;gap:4px}}
+.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.langs div{background:var(--paper);border-radius:12px;padding:14px}
+.langs b{display:block;font-family:var(--display);font-weight:500;font-size:15px}
+.langs span{font-size:13px;color:var(--muted)}
+.meter{height:4px;background:var(--line);border-radius:4px;margin-top:10px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent)}
+@media (max-width:640px){.langs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:14px}
+
+/* contact */
+.contact{background:var(--fg);color:var(--bg);padding-block:110px 40px;margin-top:80px}
+.contact h2{font-size:clamp(40px,8.5vw,132px);line-height:.9;letter-spacing:-.05em;font-weight:800}
+.contact h2 span{color:var(--accent)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:44px}
+.mail .addr{font-family:var(--display);font-size:clamp(20px,3.4vw,44px);font-weight:500;letter-spacing:-.03em;user-select:all;word-break:break-all}
+.mail button{background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;padding:12px 20px;font-weight:600;cursor:pointer}
+.c-row{display:flex;flex-wrap:wrap;gap:40px;margin-top:40px;font-size:15px;opacity:.85}
+.c-row b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:600;margin-bottom:4px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:90px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent);font-size:13px;opacity:.6}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,8,12,.92);display:grid;place-items:center;padding:calc(env(safe-area-inset-top,0px) + 60px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 60px) max(16px,env(safe-area-inset-left,0px))}
+.lb img{max-height:100%;max-width:min(100%,900px);border-radius:6px;box-shadow:0 40px 90px rgba(0,0,0,.6);object-fit:contain}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:20px}
+.lb .x{top:calc(env(safe-area-inset-top,0px) + 14px);right:max(14px,env(safe-area-inset-right,0px))}
+.lb .p{left:max(14px,env(safe-area-inset-left,0px));top:50%}
+.lb .nx{right:max(14px,env(safe-area-inset-right,0px));top:50%}
+.lb .cnt{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);left:50%;transform:translateX(-50%);color:#fff;font-size:13px;opacity:.7}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">NƏZRİN ƏLİYEVA<sup>®</sup></a>
+    <span class="avail"><i></i>Yeni layihələrə açığam</span>
+    <nav aria-label="Əsas menyu">
+      <a href="#sosial-media">İşlər</a><a href="#postlar">Postlar</a><a href="#loqo-brendinq">Loqolar</a><a href="#video-ai">Video</a><a href="#qrafik-dizayner">Haqqımda</a><a href="#elaqe">Əlaqə</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="intro" data-sec="home" aria-label="Portfolio">
+    <div class="wrap">
+      <h1 class="pf" id="pf" aria-label="Portfolio"></h1>
+      <canvas id="dots" aria-hidden="true"></canvas>
+      <div class="intro-foot">
+        <span><b>Nəzrin Əliyeva</b> · Qrafik dizayner</span>
+        <span>Sosial media · Loqo · Video və AI</span>
+        <span>2025-2026 · Bakı</span>
+        <a class="cue" href="#giris">Tanış olaq <i>↓</i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="viewbar wrap" id="viewbar" hidden>
+    <div class="vb-top">
+      <a class="back" href="#top">← Bütün portfolio</a>
+      <nav class="vtabs" aria-label="Bölmələr" id="vtabs"></nav>
+    </div>
+    <div class="vh"><h1 id="vtitle"></h1><p id="vdesc"></p></div>
+  </div>
+
+  <section class="hero" id="giris" data-sec="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--muted);margin:0 0 22px">2025-2026 · Bakı</p>
+          <h1>Nəzrin<span class="l2">Əliyeva<span class="dot">.</span></span></h1>
+          <nav class="role" aria-label="Bölmələr">
+            <a class="chip fill" href="#qrafik-dizayner">Qrafik dizayner</a>
+            <a class="chip" href="#sosial-media">Sosial media</a>
+            <a class="chip" href="#loqo-brendinq">Loqo və brendinq</a>
+            <a class="chip" href="#video-ai">Video və AI</a>
+          </nav>
+          <p class="lede">IT təhsilindən logistikaya, premium daşınmaz əmlakdan e-ticarətə qədər <b>8 brendin</b> gündəlik vizual dilini qururam: lentdə dayandıran postlar, story-lər, karusellər, loqolar, Reels videoları və süni intellektlə hazırlanan reklam çarxları.</p>
+        </div>
+        <div class="fan" id="fan" aria-label="Seçilmiş işlər"></div>
+      </div>
+      <div class="stats">
+        <div><b>8</b><span>brend və müştəri</span></div>
+        <div><b>800+</b><span>hazırlanmış vizual</span></div>
+        <div><b>3</b><span>dildə kampaniya: AZ · EN · RU</span></div>
+        <div><b>2025</b><span>Codelandia, fərqlənmə sertifikatı</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true" data-sec="home"><div class="track" id="mq"></div></div>
+
+  <section id="isler" data-sec="home sosial-media">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Seçilmiş<br>işlər</h2>
+        <p>Hər layihə öz brend rəngində və real yaşadığı formatda göstərilir: Instagram lenti, story, karusel, təqdimat, çap. Şəkillərə toxunaraq böyüdə bilərsiniz.</p>
+      </div>
+      <ol class="index" id="index"></ol>
+    </div>
+  </section>
+
+  <div id="cases" data-sec="case"></div>
+
+  <section class="posts" id="postlar" data-sec="postlar">
+    <div class="wrap">
+      <div class="pfilter" id="pfilter" role="group" aria-label="Brendə görə süz"></div>
+      <div class="wall" id="pwall"></div>
+    </div>
+  </section>
+
+  <section class="logos" id="loqolar" data-sec="loqo-brendinq">
+    <div class="wrap">
+      <div class="lg-head">
+        <div><p class="eyebrow" style="opacity:.6;margin:0 0 18px">Loqo dizaynı</p><h2>Loqolar və<br>brend işarələri</h2></div>
+        <p>Turizm agentliyindən pab-restorana və süd məhsuluna qədər. Hər brend üçün bir neçə konsept, son variant və real tətbiq: kağız, qablaşdırma etiketi, altlıq.</p>
+      </div>
+      <div id="lgwrap" style="display:grid;gap:80px"></div>
+    </div>
+  </section>
+
+  <section class="vids" id="video" data-sec="video-ai">
+    <div class="wrap">
+      <div class="sec-head" style="padding-top:0">
+        <h2>Video,<br>motion və AI</h2>
+        <p>Reels, story animasiyaları və süni intellektlə yaradılmış reklam çarxları. Videolar səssiz oynayır, səsi açmaq üçün 🔈 düyməsinə toxunun.</p>
+      </div>
+      <div class="vgrid" id="vgrid"></div>
+    </div>
+  </section>
+
+  <section class="about" id="haqqimda" data-sec="qrafik-dizayner">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow" style="color:var(--muted);margin:0 0 18px">Haqqımda</p>
+        <h2>Vizual ilə<br>danışan<br>dizayner.</h2>
+      </div>
+      <div class="cv">
+        <div>
+          <p class="big">Sosial iş və tərcümə təhsili mənə insanları dinləməyi və mesajı aydın çatdırmağı öyrədib. Dizaynda da eyni şeyi edirəm: <em>brendin nə demək istədiyini tapıram</em> və onu bir baxışda oxunan vizuala çevirirəm.</p>
+          <p style="color:var(--muted);margin:0">Gündəlik kontent sistemləri qururam: bir brend üçün eyni tonda yüzlərlə post, bayram və əlamətdar gün seriyaları, çoxdilli karusellər, sərgi və konfrans işıqlandırması. Loqo dizaynı, video montaj və süni intellektlə vizual və video yaratmaq da işimin bir hissəsidir.</p>
+        </div>
+        <div>
+          <h4>Təcrübə</h4>
+          <ul class="tl">
+            <li><div><b>Codelandia Academy</b><small>IT məktəbi və proqram mərkəzi</small></div><p>Sosial şəbəkələr üçün post və story dizaynları, ilkin motion videolar. Rəqəmsal və çap üçün sənədlər, blanklar, forum təqdimatı.</p></li>
+            <li><div><b>Puflandia</b><small>Puf və aksesuar brendi</small></div><p>Kampaniya və məhsul təqdimatları üçün kreativ vizual həllər, promo materiallar, korporativ hədiyyə kataloqu.</p></li>
+            <li><div><b>Freelancer</b><small>Müxtəlif brendlər</small></div><p>SoftMir, Silk Route Transit, Malibu Residence, Enjoy Travel, Merkuri Təhsil üçün sosial media və qrafik dizayn. Turan Travel Agency, Calipso, Sumax Baku üçün loqo dizaynı. Müştərinin istəyinə uyğun, vaxtında və keyfiyyətli təhvil.</p></li>
+            <li><div><b>Robotzadə</b><small>Qrafik dizayner</small></div><p>Sosial media və rəqəmsal platformalar üçün vizual dizaynlar. Foto və video çəkilişlərində iştirak, bəzi kontentlərin müstəqil çəkilişi.</p></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Təhsil və sertifikatlar</h4>
+          <ul class="tl">
+            <li><div><b>Codelandia IT School</b><small>2025</small></div><p>Qrafik dizayn: vizual kommunikasiya, sosial media dizaynı, brendinq, Adobe alətləri. Fərqlənmə sertifikatı.</p></li>
+            <li><div><b>Azərbaycan Kooperasiya Universiteti</b><small>2020-2024</small></div><p>Sosial iş və tərcümə fakültəsi.</p></li>
+            <li><div><b>The Second Eurasian Forum on AI &amp; Data Science</b><small>2025</small></div><p>Graphic Designer sertifikatı.</p></li>
+            <li><div><b>Coursera</b><small>Onlayn kurs</small></div><p>Adobe Photoshop Image Editing.</p></li>
+            <li><div><b>Vebinar</b><small>Süni intellekt</small></div><p>How GenAI can enhance your team's productivity.</p></li>
+          </ul>
+        </div>
+        <div class="ai-box">
+          <h4 style="margin:0">Süni intellekt və video</h4>
+          <p>Süni intellekt alətlərini gündəlik işimdə istifadə edirəm: ideya və mətn üçün ChatGPT və Gemini, vizual və mokaplar üçün şəkil generasiyası, məhsul və daşınmaz əmlak üçün AI video, məsələn 2D mənzil planından 3D tura və Yeni il reklam çarxlarına qədər. Reels və story videolarını özüm montaj edirəm, loqo və post animasiyaları hazırlayıram.</p>
+          <div class="tools"><span>ChatGPT</span><span>Gemini</span><span>Prompt yazma</span><span>AI şəkil generasiyası</span><span>AI video generasiyası</span><span>Reels montajı</span><span>Motion dizayn</span><span>Loqo animasiyası</span></div>
+        </div>
+        <div>
+          <h4>Alətlər</h4>
+          <div class="tools"><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>CapCut</span><span>Canva</span><span>Adobe Express</span><span>Mokap və 3D kompozisiya</span><span>Foto və video çəkiliş</span><span>Video montaj</span></div>
+        </div>
+        <div>
+          <h4>Dillər</h4>
+          <div class="langs">
+            <div><b>Azərbaycan</b><span>Ana dili</span><div class="meter"><i style="width:100%"></i></div></div>
+            <div><b>İngilis</b><span>B1-B2</span><div class="meter"><i style="width:70%"></i></div></div>
+            <div><b>Rus</b><span>A2-B1</span><div class="meter"><i style="width:50%"></i></div></div>
+            <div><b>Koreya</b><span>A2</span><div class="meter"><i style="width:30%"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="elaqe" data-sec="all">
+    <div class="wrap">
+      <p class="eyebrow" style="opacity:.6;margin:0 0 22px">Əlaqə</p>
+      <h2>Gəlin brendinizi<br><span>görünən</span> edək.</h2>
+      <div class="mail">
+        <span class="addr" id="addr">nazringraph@gmail.com</span>
+        <button type="button" id="copy">E-poçtu kopyala</button>
+      </div>
+      <div class="c-row">
+        <div><b>Telefon</b>+994 50 503 58 04<br>+994 55 600 95 60</div>
+        <div><b>Şəhər</b>Bakı, Azərbaycan</div>
+        <div><b>Format</b>Ştat, layihə əsaslı və ya freelance</div>
+      </div>
+      <div class="foot"><span>© 2026 Nəzrin Əliyeva</span><span>Bütün işlər müştərilər üçün hazırlanıb, brend adları sahiblərinə məxsusdur.</span></div>
+    </div>
+  </section>
+</main>
+
+<div class="peek" id="peek"><img alt=""></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Şəkil baxışı">
+  <img alt="">
+  <button class="x" type="button" aria-label="Bağla">✕</button>
+  <button class="p" type="button" aria-label="Əvvəlki">←</button>
+  <button class="nx" type="button" aria-label="Növbəti">→</button>
+  <div class="cnt"></div>
+</div>
+
+<script id="data" type="application/json">{"data": {"codelandia": {"feed": [{"s": "img/codelandia/fin0.webp", "r": 1.25}, {"s": "img/codelandia/fin1.webp", "r": 1.25}, {"s": "img/codelandia/fin2.webp", "r": 1.25}, {"s": "img/codelandia/fin3.webp", "r": 1.25}, {"s": "img/codelandia/fin4.webp", "r": 1.25}, {"s": "img/codelandia/fin19.webp", "r": 1.25}, {"s": "img/codelandia/fin27.webp", "r": 1.25}, {"s": "img/codelandia/fin151.webp", "r": 1.25}, {"s": "img/codelandia/fin156.webp", "r": 1.778}, {"s": "img/codelandia/fin175.webp", "r": 1.25}, {"s": "img/codelandia/fin223.webp", "r": 1.25}, {"s": "img/codelandia/fin39.webp", "r": 1.25}], "stories": [{"s": "img/codelandia/fin145.webp", "r": 1.778}, {"s": "img/codelandia/fin146.webp", "r": 1.778}, {"s": "img/codelandia/fin147.webp", "r": 1.778}, {"s": "img/codelandia/fin247.webp", "r": 1.778}, {"s": "img/codelandia/fin250.webp", "r": 1.778}, {"s": "img/codelandia/fin252.webp", "r": 1.778}], "cyber": [{"s": "img/codelandia/cod226.webp", "r": 1.25}, {"s": "img/codelandia/cod227.webp", "r": 1.25}, {"s": "img/codelandia/cod228.webp", "r": 1.25}, {"s": "img/codelandia/cod229.webp", "r": 1.25}, {"s": "img/codelandia/cod230.webp", "r": 1.25}, {"s": "img/codelandia/cod231.webp", "r": 1.25}], "ai": [{"s": "img/codelandia/cod193.webp", "r": 1.25}, {"s": "img/codelandia/cod194.webp", "r": 1.25}, {"s": "img/codelandia/cod195.webp", "r": 1.25}, {"s": "img/codelandia/cod196.webp", "r": 1.25}, {"s": "img/codelandia/cod197.webp", "r": 1.25}, {"s": "img/codelandia/cod198.webp", "r": 1.25}, {"s": "img/codelandia/cod199.webp", "r": 1.25}], "days": [{"s": "img/codelandia/fin117.webp", "r": 1.25}, {"s": "img/codelandia/fin201.webp", "r": 1.778}, {"s": "img/codelandia/fin203.webp", "r": 1.778}, {"s": "img/codelandia/fin149.webp", "r": 1.25}, {"s": "img/codelandia/fin18.webp", "r": 1.25}, {"s": "img/codelandia/fin159.webp", "r": 1.25}], "deck": [{"s": "img/codelandia/cod8.webp", "r": 0.562}, {"s": "img/codelandia/cod9.webp", "r": 0.562}, {"s": "img/codelandia/cod11.webp", "r": 0.562}, {"s": "img/codelandia/cod12.webp", "r": 0.562}, {"s": "img/codelandia/cod23.webp", "r": 0.562}, {"s": "img/codelandia/cod24.webp", "r": 0.562}, {"s": "img/codelandia/cod37.webp", "r": 0.562}, {"s": "img/codelandia/cod38.webp", "r": 0.562}, {"s": "img/codelandia/cod44.webp", "r": 0.562}], "paper": [{"s": "img/codelandia/fin128.webp", "r": 1.415}, {"s": "img/codelandia/fin131.webp", "r": 1.415}, {"s": "img/codelandia/fin133.webp", "r": 1.415}, {"s": "img/codelandia/fin96.webp", "r": 0.707}, {"s": "img/codelandia/fin266.webp", "r": 0.707}, {"s": "img/codelandia/fin222.webp", "r": 0.712}], "photo": [{"s": "img/codelandia/fin108.webp", "r": 1.37}, {"s": "img/codelandia/fin109.webp", "r": 1.0}, {"s": "img/codelandia/fin110.webp", "r": 1.37}]}, "puflandia": {"feed": [{"s": "img/puflandia/puf121.webp", "r": 1.25}, {"s": "img/puflandia/puf122.webp", "r": 1.25}, {"s": "img/puflandia/puf123.webp", "r": 1.25}, {"s": "img/puflandia/puf124.webp", "r": 1.25}, {"s": "img/puflandia/puf125.webp", "r": 1.25}, {"s": "img/puflandia/puf126.webp", "r": 1.25}, {"s": "img/puflandia/puf127.webp", "r": 1.25}, {"s": "img/puflandia/puf128.webp", "r": 1.25}, {"s": "img/puflandia/puf113.webp", "r": 1.25}, {"s": "img/puflandia/puf98.webp", "r": 1.25}, {"s": "img/puflandia/puf99.webp", "r": 1.778}, {"s": "img/puflandia/puf112.webp", "r": 1.25}], "gift": [{"s": "img/puflandia/puf145.webp", "r": 1.25}, {"s": "img/puflandia/puf146.webp", "r": 1.25}, {"s": "img/puflandia/puf147.webp", "r": 1.25}, {"s": "img/puflandia/puf148.webp", "r": 1.25}, {"s": "img/puflandia/puf149.webp", "r": 1.25}, {"s": "img/puflandia/puf150.webp", "r": 1.25}, {"s": "img/puflandia/puf151.webp", "r": 1.25}, {"s": "img/puflandia/puf153.webp", "r": 1.25}], "fun": [{"s": "img/puflandia/puf109.webp", "r": 1.25}, {"s": "img/puflandia/puf110.webp", "r": 1.25}, {"s": "img/puflandia/puf111.webp", "r": 1.25}, {"s": "img/puflandia/puf64.webp", "r": 1.25}, {"s": "img/puflandia/puf65.webp", "r": 1.25}, {"s": "img/puflandia/puf66.webp", "r": 1.25}, {"s": "img/puflandia/puf67.webp", "r": 1.25}, {"s": "img/puflandia/puf68.webp", "r": 1.25}, {"s": "img/puflandia/puf83.webp", "r": 1.25}, {"s": "img/puflandia/puf107.webp", "r": 1.25}], "icons": [{"s": "img/puflandia/puf8.webp", "r": 1.25}, {"s": "img/puflandia/puf9.webp", "r": 1.25}, {"s": "img/puflandia/puf12.webp", "r": 1.25}, {"s": "img/puflandia/puf13.webp", "r": 1.25}, {"s": "img/puflandia/puf14.webp", "r": 1.25}, {"s": "img/puflandia/puf15.webp", "r": 1.25}, {"s": "img/puflandia/puf5.webp", "r": 1.25}, {"s": "img/puflandia/puf6.webp", "r": 1.25}], "coll": [{"s": "img/puflandia/puf3.webp", "r": 1.25}, {"s": "img/puflandia/puf48.webp", "r": 1.25}, {"s": "img/puflandia/puf49.webp", "r": 1.25}, {"s": "img/puflandia/puf87.webp", "r": 1.25}, {"s": "img/puflandia/puf91.webp", "r": 1.25}, {"s": "img/puflandia/puf116.webp", "r": 1.25}, {"s": "img/puflandia/puf117.webp", "r": 1.25}, {"s": "img/puflandia/puf10.webp", "r": 1.25}]}, "softmir": {"feed": [{"s": "img/softmir/sof8.webp", "r": 1.25}, {"s": "img/softmir/sof10.webp", "r": 1.25}, {"s": "img/softmir/sof11.webp", "r": 1.25}, {"s": "img/softmir/sof12.webp", "r": 1.25}, {"s": "img/softmir/sof13.webp", "r": 1.25}, {"s": "img/softmir/sof14.webp", "r": 1.25}, {"s": "img/softmir/sof15.webp", "r": 1.25}, {"s": "img/softmir/sof17.webp", "r": 1.25}, {"s": "img/softmir/sof18.webp", "r": 1.25}, {"s": "img/softmir/sof19.webp", "r": 1.25}, {"s": "img/softmir/sof20.webp", "r": 1.25}, {"s": "img/softmir/sof21.webp", "r": 1.25}], "v1": [{"s": "img/softmir/sof0.webp", "r": 1.25}, {"s": "img/softmir/sof1.webp", "r": 1.25}, {"s": "img/softmir/sof6.webp", "r": 1.25}, {"s": "img/softmir/sof7.webp", "r": 1.25}], "v2": [{"s": "img/softmir/sof15.webp", "r": 1.25}, {"s": "img/softmir/sof11.webp", "r": 1.25}, {"s": "img/softmir/sof19.webp", "r": 1.25}, {"s": "img/softmir/sof26.webp", "r": 1.25}], "price": [{"s": "img/softmir/sm20.webp", "r": 1.25}, {"s": "img/softmir/sm22.webp", "r": 1.25}, {"s": "img/softmir/sm24.webp", "r": 1.25}, {"s": "img/softmir/sm26.webp", "r": 1.25}, {"s": "img/softmir/sm28.webp", "r": 1.25}], "pstory": [{"s": "img/softmir/sm21.webp", "r": 1.778}, {"s": "img/softmir/sm23.webp", "r": 1.778}, {"s": "img/softmir/sm25.webp", "r": 1.778}, {"s": "img/softmir/sm27.webp", "r": 1.778}, {"s": "img/softmir/sm29.webp", "r": 1.778}]}, "srt": {"az": [{"s": "img/srt/srt48.webp", "r": 1.25}, {"s": "img/srt/srt49.webp", "r": 1.25}, {"s": "img/srt/srt50.webp", "r": 1.25}, {"s": "img/srt/srt51.webp", "r": 1.25}, {"s": "img/srt/srt52.webp", "r": 1.25}], "en": [{"s": "img/srt/srt53.webp", "r": 1.25}, {"s": "img/srt/srt54.webp", "r": 1.25}, {"s": "img/srt/srt55.webp", "r": 1.25}, {"s": "img/srt/srt56.webp", "r": 1.25}, {"s": "img/srt/srt57.webp", "r": 1.25}], "ru": [{"s": "img/srt/srt58.webp", "r": 1.25}, {"s": "img/srt/srt59.webp", "r": 1.25}, {"s": "img/srt/srt60.webp", "r": 1.25}, {"s": "img/srt/srt61.webp", "r": 1.25}, {"s": "img/srt/srt62.webp", "r": 1.25}], "logi": [{"s": "img/srt/srt63.webp", "r": 1.25}, {"s": "img/srt/srt64.webp", "r": 1.25}, {"s": "img/srt/srt65.webp", "r": 1.25}, {"s": "img/srt/srt66.webp", "r": 1.25}, {"s": "img/srt/srt75.webp", "r": 1.25}, {"s": "img/srt/srt76.webp", "r": 1.25}, {"s": "img/srt/srt77.webp", "r": 1.25}, {"s": "img/srt/srt78.webp", "r": 1.25}], "serv": [{"s": "img/srt/srt18.webp", "r": 1.25}, {"s": "img/srt/srt19.webp", "r": 1.25}, {"s": "img/srt/srt16.webp", "r": 1.25}, {"s": "img/srt/srt27.webp", "r": 1.25}, {"s": "img/srt/srt35.webp", "r": 1.25}, {"s": "img/srt/srt47.webp", "r": 1.25}]}, "malibu": {"logo": [{"s": "img/malibu/mal63.webp", "r": 1.0}, {"s": "img/malibu/mal9.webp", "r": 0.946}], "car": [{"s": "img/malibu/mal0.webp", "r": 1.25}, {"s": "img/malibu/mal53.webp", "r": 1.25}, {"s": "img/malibu/mal54.webp", "r": 1.25}, {"s": "img/malibu/mal55.webp", "r": 1.25}, {"s": "img/malibu/mal56.webp", "r": 1.25}, {"s": "img/malibu/mal57.webp", "r": 1.25}, {"s": "img/malibu/mal58.webp", "r": 1.25}], "plans": [{"s": "img/malibu/mal1.webp", "r": 1.25}, {"s": "img/malibu/mal24.webp", "r": 1.25}, {"s": "img/malibu/mal33.webp", "r": 1.319}, {"s": "img/malibu/mal38.webp", "r": 1.25}, {"s": "img/malibu/mal41.webp", "r": 1.302}, {"s": "img/malibu/mal66.webp", "r": 1.25}], "camp": [{"s": "img/malibu/mal51.webp", "r": 1.25}, {"s": "img/malibu/mal62.webp", "r": 1.25}, {"s": "img/malibu/mal64.webp", "r": 1.25}, {"s": "img/malibu/mal65.webp", "r": 1.25}, {"s": "img/malibu/mal68.webp", "r": 1.25}, {"s": "img/malibu/mal40.webp", "r": 1.25}, {"s": "img/malibu/mal43.webp", "r": 1.778}]}, "enjoy": {"wall": [{"s": "img/enjoy/fin55.webp", "r": 1.25}, {"s": "img/enjoy/fin62.webp", "r": 1.25}, {"s": "img/enjoy/fin64.webp", "r": 1.25}, {"s": "img/enjoy/fin92.webp", "r": 1.25}, {"s": "img/enjoy/fin98.webp", "r": 1.25}, {"s": "img/enjoy/fin85.webp", "r": 1.25}, {"s": "img/enjoy/fin86.webp", "r": 1.25}, {"s": "img/enjoy/fin160.webp", "r": 1.25}, {"s": "img/enjoy/fin163.webp", "r": 1.25}, {"s": "img/enjoy/fin164.webp", "r": 1.25}, {"s": "img/enjoy/fin196.webp", "r": 1.25}, {"s": "img/enjoy/fin264.webp", "r": 1.25}, {"s": "img/enjoy/fin283.webp", "r": 1.25}, {"s": "img/enjoy/fin285.webp", "r": 1.25}, {"s": "img/enjoy/fin297.webp", "r": 1.25}, {"s": "img/enjoy/fin65.webp", "r": 1.778}]}, "merkuri": {"feed": [{"s": "img/merkuri/fin48.webp", "r": 1.25}, {"s": "img/merkuri/fin52.webp", "r": 1.25}, {"s": "img/merkuri/fin101.webp", "r": 1.25}, {"s": "img/merkuri/fin106.webp", "r": 1.25}, {"s": "img/merkuri/fin114.webp", "r": 1.25}, {"s": "img/merkuri/fin115.webp", "r": 1.25}, {"s": "img/merkuri/fin135.webp", "r": 1.25}, {"s": "img/merkuri/fin171.webp", "r": 1.25}, {"s": "img/merkuri/fin195.webp", "r": 1.25}, {"s": "img/merkuri/fin204.webp", "r": 1.25}, {"s": "img/merkuri/fin209.webp", "r": 1.25}, {"s": "img/merkuri/fin278.webp", "r": 1.25}], "wall": [{"s": "img/merkuri/fin289.webp", "r": 1.25}, {"s": "img/merkuri/fin291.webp", "r": 1.25}, {"s": "img/merkuri/fin293.webp", "r": 1.25}, {"s": "img/merkuri/fin168.webp", "r": 1.25}, {"s": "img/merkuri/fin173.webp", "r": 1.25}, {"s": "img/merkuri/fin269.webp", "r": 1.25}, {"s": "img/merkuri/fin265.webp", "r": 1.25}, {"s": "img/merkuri/fin143.webp", "r": 1.25}, {"s": "img/merkuri/fin73.webp", "r": 1.25}, {"s": "img/merkuri/fin75.webp", "r": 1.25}, {"s": "img/merkuri/fin286.webp", "r": 1.25}, {"s": "img/merkuri/fin199.webp", "r": 1.25}]}, "interedu": {"wall": [{"s": "img/interedu/ie00.webp", "r": 1.25}, {"s": "img/interedu/ie01.webp", "r": 1.25}, {"s": "img/interedu/ie02.webp", "r": 1.25}, {"s": "img/interedu/ie03.webp", "r": 1.25}, {"s": "img/interedu/ie04.webp", "r": 1.25}, {"s": "img/interedu/ie05.webp", "r": 1.25}, {"s": "img/interedu/ie06.webp", "r": 1.25}, {"s": "img/interedu/ie07.webp", "r": 1.25}, {"s": "img/interedu/ie08.webp", "r": 1.25}, {"s": "img/interedu/ie09.webp", "r": 1.25}, {"s": "img/interedu/ie10.webp", "r": 1.25}, {"s": "img/interedu/ie11.webp", "r": 1.25}, {"s": "img/interedu/ie12.webp", "r": 1.25}, {"s": "img/interedu/ie13.webp", "r": 1.25}, {"s": "img/interedu/ie14.webp", "r": 1.25}, {"s": "img/interedu/ie15.webp", "r": 1.25}]}, "ig": {"codelandia": {"s": "img/ig/codelandia.webp", "r": 1.585}, "enjoy": {"s": "img/ig/enjoy.webp", "r": 1.719}, "malibu": {"s": "img/ig/malibu.webp", "r": 1.679}, "merkuri": {"s": "img/ig/merkuri.webp", "r": 1.719}, "puflandia": {"s": "img/ig/puflandia.webp", "r": 1.568}, "softmir": {"s": "img/ig/softmir.webp", "r": 1.583}, "srt": {"s": "img/ig/srt.webp", "r": 1.592}}, "logos": {"calipso_m": {"s": "img/logos/calipso_m.webp", "r": 1.286}, "calipso_p0": {"s": "img/logos/calipso_p0.webp", "r": 0.685}, "calipso_p1": {"s": "img/logos/calipso_p1.webp", "r": 0.639}, "sumax_label1": {"s": "img/logos/sumax_label1.webp", "r": 0.261}, "sumax_label2": {"s": "img/logos/sumax_label2.webp", "r": 0.261}, "sumax_logo": {"s": "img/logos/sumax_logo.webp", "r": 1.25}, "turan_m1": {"s": "img/logos/turan_m1.webp", "r": 0.666}, "turan_m3": {"s": "img/logos/turan_m3.webp", "r": 0.666}, "turan_m4": {"s": "img/logos/turan_m4.webp", "r": 0.666}, "turan_m5": {"s": "img/logos/turan_m5.webp", "r": 0.666}, "turan_p0": {"s": "img/logos/turan_p0.webp", "r": 1.25}, "turan_p1": {"s": "img/logos/turan_p1.webp", "r": 1.25}, "turan_p2": {"s": "img/logos/turan_p2.webp", "r": 1.25}, "turan_p3": {"s": "img/logos/turan_p3.webp", "r": 1.25}, "turan_p4": {"s": "img/logos/turan_p4.webp", "r": 1.208}}}}</script>
+<script>
+const {data:D}=JSON.parse(document.getElementById('data').textContent);
+const CASES=[
+ {id:'codelandia',name:'Codelandia',handle:'codelandia.edu.az',init:'C',sector:'IT təhsil · akademiya',role:'Qrafik dizayner, in-house',year:'2025-2026',del:'Postlar, story, kampaniya, blanklar, forum təqdimatı',
+  cb:'#E6F4EE',ci:'#0B2140',ca:'#1FA971',pal:[['#1FA971','Yaşıl'],['#0B2140','Gecə'],['#5B3FD9','Kiber'],['#BEE9D6','Nanə'],['#FFFFFF','Ağ']],
+  brief:'IT məktəbi üçün gündəlik kontent sistemi: kurs elanları, kiber təhlükəsizlik maarifləndirməsi, Novruz çərşənbələrini proqramçı dilinə çevirən "Clean Code Day" seriyası və Süni İntellekt Avrasiya Forumu üçün sponsor təqdimatı.',
+  bio:'IT School & Software Center. Proqramlaşdırma, data analitika, kiber təhlükəsizlik.',
+  blocks:[
+   {t:'feed',k:'feed',s:'Vahid ton: yaşıl-nanə qradiyent, 3D obyekt, qısa başlıq. 12,7 min izləyicili hesabın gündəlik lenti.'},
+   {t:'stories',k:'stories',h:'Story seriyası',s:'Su çərşənbəsi → "Git Hamamı", "Kod Çayı" və kiber statistika'},
+   {t:'strip',k:'ai',h:'Karusel: Süni intellekt haqqında bilmədikləriniz',s:'7 slayd, maskot personajla'},
+   {t:'panel',k:'cyber',h:'Cyber Health Innovations',s:'Tünd, kinematoqrafik ton: bir obyekt, bir rəqəm, bir məsləhət',pb:'#060D0A',pi:'#DDF5EA'},
+   {t:'wall',k:'days',h:'Əlamətdar günlər və bayramlar',s:'Novruz, 8 Mart, 26 Fevral',cls:'cols3'},
+   {t:'deck',k:'deck',h:'Avrasiya Süni İntellekt Forumu · sponsor təqdimatı',s:'16:9, ağ-qara-yaşıl, spiker və universitet səhifələri'},
+   {t:'desk',k:'paper',h:'Korporativ üslub: blank, sertifikat, diplom',s:'Çap üçün',desk:'#D6E6DE'},
+   {t:'photos',k:'photo',h:'Brend mokapları',s:'Ofis mühitində bayraq və loqo'}
+  ]},
+ {id:'puflandia',name:'Puflandia',handle:'puflandia.az',init:'P',sector:'Puf və ev aksesuarları · e-ticarət',role:'Qrafik dizayner',year:'2026',del:'Kampaniya vizualları, hədiyyə kataloqu, ikon dəsti, kolleksiya',
+  cb:'#ECE8F8',ci:'#1D1F73',ca:'#F2691C',pal:[['#2A2D8F','İndigo'],['#B7A6E6','Lavanda'],['#F2691C','Narıncı'],['#121838','Gecə'],['#F5F1EC','Krem']],
+  brief:'Yumşaq, isti və bir az da zarafatcıl brend səsi. Hər mövsüm üçün ayrıca kampaniya: Yeni il hədiyyə qutuları, Halloween, Puflu Cümə, Müəllimlər günü. Məhsulu interyerdə, insanla birlikdə göstərmək əsas qaydadır.',
+  bio:'Rahatlığın ən yumşaq forması. Puf, yastıq və aksesuarlar.',
+  blocks:[
+   {t:'feed',k:'gift',side:[1,3],s:'Lentin üst sırası: Yeni il kampaniyası, hədiyyə qutuları və balış hədiyyəsi aksiyası.'},
+   {t:'wall',k:'gift',h:'Korporativ hədiyyə qutuları',s:'Lavanda + gecə göyü, premium qablaşdırma',cls:'cols3'},
+   {t:'icons',k:'icons',h:'İkon dəsti',s:'Brend pufu əsasında xidmət ikonları'},
+   {t:'wall',k:'fun',h:'Kampaniyalar',s:'Halloween, Puflu Cümə, oyun fasiləsi, Formula 1 həftəsi'},
+   {t:'wall',k:'coll',h:'Yeni kolleksiya: aksesuarlar',s:'Gözəllik və səyahət məhsulları'}
+  ]},
+ {id:'softmir',name:'SoftMir',handle:'softmir_',init:'S',sector:'Rəqəmsal abunəliklər mağazası',role:'Brend vizualı və kontent',year:'2026',del:'3D məhsul postları, qiymət kataloqu, story, iterasiya',
+  cb:'#E8EAF2',ci:'#0A0F3C',ca:'#2440FF',pal:[['#2440FF','Kobalt'],['#0A0F3C','Gecə'],['#F2F2F0','Boz-ağ'],['#9DB7FF','Səma'],['#FFFFFF','Ağ']],
+  brief:'Premium proqram abunəlikləri satan brend üçün tanınan şablon: boz-ağ fon, kobalt göy aksent, hər məhsul üçün 3D obyekt kompozisiyası və aydın qiymət. Seriya iki iterasiyadan keçib: ikinci versiyada qiymət ön plana çıxıb, loqo və tipoqrafiya güclənib.',
+  bio:'Bütün premium proqramlar bir ünvanda.',
+  blocks:[
+   {t:'feed',k:'feed',s:'Bir sistem, 12 məhsul: boz-ağ fon, kobalt aksent, 3D obyekt və qiymət.'},
+   {t:'compare',a:'v1',b:'v2',h:'İterasiya: 1-ci versiya → 2-ci versiya',s:'Sürüşdürüb müqayisə edin'},
+   {t:'wall',k:'price',h:'Qiymət kataloqu',s:'Post formatı',cls:'cols3'},
+   {t:'stories',k:'pstory',h:'Qiymət kataloqu · story',s:'9:16'}
+  ]},
+ {id:'srt',name:'Silk Route Transit',handle:'silk_route_transit',init:'S',sector:'Beynəlxalq logistika',role:'Qrafik dizayner',year:'2026',del:'Sərgi və konfrans işıqlandırması, 3 dildə karusel, xidmət postları',
+  cb:'#13224A',ci:'#F6EFE8',ca:'#E4572E',pal:[['#13224A','Navy'],['#E4572E','Terrakota'],['#F6EFE8','Krem'],['#0A1430','Dərin'],['#C9B9AE','Qum']],
+  brief:'Logistika şirkətinin Pekin, İstanbul və Daşkənddəki tədbirlərini eyni gün üç dildə yayımlamaq üçün karusel sistemi. Tünd göy foto slaydlar və krem informasiya slaydları növbələşir, terrakota aksent şirkətin loqosundan gəlir.',
+  bio:'Silk Route Transit. Beynəlxalq yükdaşıma.',
+  blocks:[
+   {t:'feed',k:'logi',side:[0,4],s:'Hesabın bütün vizual dili: loqo, şrift, rəng sistemi və sərgi karuselləri.'},
+   {t:'langs',h:'CAREC İnstitutu konfransı, Pekin',s:'Bir karusel, üç dil'},
+   {t:'wall',k:'logi',h:'Logitrans Türkiyə və TransLogistica Özbəkistan',s:'Sərgi işıqlandırması'},
+   {t:'wall',k:'serv',h:'Xidmət postları',s:'FTL və LTL daşımalar, xidmətlər siyahısı',cls:'cols3'}
+  ]},
+ {id:'malibu',name:'Malibu Residence',handle:'malibu__residence',init:'M',sector:'Premium yaşayış kompleksi',role:'Qrafik dizayner',year:'2026',del:'Karusel, mənzil planları, kampaniya postları',
+  cb:'#2E3D35',ci:'#EFE8D8',ca:'#CBAA68',pal:[['#2E3D35','Şalfey'],['#CBAA68','Qızıl'],['#B9B49C','Xaki'],['#EFE8D8','Fil sümüyü'],['#0F1A20','Gecə']],
+  brief:'Dənizkənarı kompleks üçün sakit, lüks ton: şalfey yaşılı, qızılı loqo və axşam işığında renderlər. Mənzil planları eyni fon və tipoqrafiya ilə seriya halında hazırlanıb.',
+  bio:'Seabreeze. Dənizə birbaşa çıxış.',
+  blocks:[
+   {t:'feed',k:'camp',side:[0,4],s:'Dalğavari memarlıq, şalfey-qızılı palitra, 10% və 20% kampaniyaları, mənzil planları.'},
+   {t:'strip',k:'car',h:'Karusel: kompleksin imkanları',s:'Dəniz, parkinq, ticarət, restoran, spa, yaxta pirsi, aquapark'},
+   {t:'malibu',h:'Loqo və mənzil planları',s:'1 və 2 otaqlı mənzillər'},
+   {t:'wall',k:'camp',h:'Kampaniya postları',s:'Investisiya, status, memarlıq'}
+  ]},
+ {id:'enjoy',name:'Enjoy Travel',handle:'enjoytravel_baku',init:'E',sector:'Turizm agentliyi',role:'Qrafik dizayner',year:'2026',del:'Tur posterləri, story',
+  cb:'#F4E7D1',ci:'#12345A',ca:'#E9801A',pal:[['#E9801A','Gün batımı'],['#1F7BB6','Dəniz'],['#12345A','Dərin'],['#F4E7D1','Qum'],['#FFFFFF','Ağ']],
+  brief:'Hər istiqamət öz afişasını alır: böyük, cəsarətli şəhər adı, dramatik foto və tarix, qiymət, əlaqə üçün sabit alt zolaq. Antalya, Bali, Doha, Roma, Misir, Çin, Monteneqro, Özbəkistan.',
+  bio:'',
+  blocks:[{t:'feed',k:'wall',side:[0,8],s:'Hər istiqamət öz afişası ilə: Vyetnam, Misir, Kapadokya, Ümrə ziyarəti.'},{t:'wall',k:'wall',h:'Tur posterləri',s:'Seçilmiş istiqamətlər'}]},
+ {id:'interedu',name:'InterEdu',handle:'interedu',init:'I',sector:'Təhsil mərkəzi · IELTS, SAT, YÖS',role:'Qrafik dizayner',year:'2026',del:'Kurs elanları, kampaniya, karusel',
+  cb:'#E8EEFB',ci:'#0B2A6B',ca:'#1A4FD6',pal:[['#1A4FD6','Kobalt'],['#0B2A6B','Navy'],['#E2B23A','Qızılı'],['#E8EEFB','Açıq göy'],['#FFFFFF','Ağ']],
+  brief:'IELTS, SAT, YÖS, ingilis dili və xaricdə təhsil kursları üçün kampaniya. Hər post bir obyektlə danışır: möhürlü məktub, arxiv qovluğu, istiqamət lövhəsi, Azadlıq heykəli. Göy-ağ palitra və loqo bütün lenti bir-birinə bağlayır.',
+  bio:'',
+  blocks:[{t:'wall',k:'wall',h:'Kampaniya postları',s:'IELTS, SAT, YÖS, ingilis dili, SMM təlimi, xaricdə təhsil',cls:'cols3'}]},
+ {id:'merkuri',name:'Merkuri Təhsil',handle:'merkuri.tehsil',init:'M',sector:'Xaricdə təhsil',role:'Qrafik dizayner',year:'2026',del:'İxtisas postları, kampaniya, story',
+  cb:'#EAEEF6',ci:'#0E2A5A',ca:'#7A4BE0',pal:[['#0E2A5A','Navy'],['#F28C28','Narıncı'],['#7A4BE0','Bənövşəyi'],['#3D7BD9','Göy'],['#FFFFFF','Ağ']],
+  brief:'Ukrayna, Özbəkistan və Avropada təhsil istəyən gənclər üçün ixtisas-ixtisas kampaniya. Hər post bir sualla başlayır və bir peşəni vizual metafora ilə göstərir: pilot üçün kitabdan uçuş zolağı, hüquq üçün tərəzi, game design üçün nəhəng konsol.',
+  bio:'Xaricdə təhsil üçün etibarlı istiqamət.',
+  blocks:[{t:'feed',k:'feed',s:'6 min izləyicili hesab üçün ixtisas seriyası və kampaniya postları.'},{t:'wall',k:'wall',h:'Kampaniya postları',s:'Tibb, İT, psixologiya, imtahansız qəbul'}]}
+];
+
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dim=o=>`width="600" height="${Math.round(600*(o.r||1.25))}"`;
+const img=(o,cls='',lazy=true,alt='')=>`<img src="${o.s}" ${dim(o)} ${lazy?'loading="lazy"':''} decoding="async" alt="${esc(alt)}" class="${cls}">`;
+let GID=0;const GROUPS={};
+function grp(list){const g='g'+(GID++);GROUPS[g]=list.map(x=>x.s);return g}
+function z(list,o,i,g,alt){return `<img src="${o.s}" ${dim(o)} loading="lazy" decoding="async" alt="${esc(alt)}" class="zoom" data-g="${g}" data-i="${i}">`}
+
+// intro: PORTFOLIO letters
+(function(){
+ const pf=document.getElementById('pf');
+ pf.innerHTML=[...'PORTFOLIO'].map((c,i)=>`<span class="ch" style="--i:${i}" aria-hidden="true"><span>${c}</span></span>`).join('');
+ const fit=()=>{pf.style.fontSize='100px';const w=pf.scrollWidth,target=pf.parentElement.clientWidth-parseFloat(getComputedStyle(pf.parentElement).paddingLeft)-parseFloat(getComputedStyle(pf.parentElement).paddingRight);if(w>0)pf.style.fontSize=(100*target/w*0.995)+'px'};
+ fit();(document.fonts&&document.fonts.ready||Promise.resolve()).then(fit);addEventListener('resize',fit);
+ const chs=[...pf.querySelectorAll('.ch')];
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(()=>{const c=chs[Math.floor(Math.random()*chs.length)];c.classList.add('o');setTimeout(()=>c.classList.remove('o'),650)},1600);
+ }
+})();
+
+// intro: halftone square field (waves + cursor + click ripples)
+(function(){
+ const cv=document.getElementById('dots');if(!cv)return;const cx=cv.getContext('2d');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let W=0,H=0,mx=-9999,my=-9999,vis=true,raf=0;const rip=[];
+ function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*d);cv.height=Math.round(H*d);cx.setTransform(d,0,0,d,0,0)}
+ function draw(t){
+  cx.clearRect(0,0,W,H);
+  const gap=W<600?24:40,max=gap*.66,diag=Math.hypot(W,H);
+  for(let i=rip.length-1;i>=0;i--)if(t-rip[i].t>2200)rip.splice(i,1);
+  for(let y=gap/2;y<H+gap;y+=gap){for(let x=gap/2;x<W;x+=gap){
+   let b=Math.max(0,1-Math.hypot(x,y*1.5)/(diag*.92));b=Math.pow(b,1.7);
+   const wv=reduce?1:.74+.26*Math.sin(t*.0017-(x*.9+y)*.012);
+   const md=Math.hypot(x-mx,y-my);const m=Math.max(0,1-md/180);
+   let r=0;for(const p of rip){const rad=(t-p.t)*.45,dd=Math.abs(Math.hypot(x-p.x,y-p.y)-rad);if(dd<50)r=Math.max(r,(1-dd/50)*(1-(t-p.t)/2200))}
+   let s=Math.max(1.4,max*b*wv+max*.95*m*m+max*.8*r);s=Math.min(s,gap*.92);
+   cx.fillStyle=(m>.72||r>.6)?'#7B6FFF':'#F6F4F1';
+   cx.fillRect(x-s/2,y-s/2,s,s);
+  }}
+ }
+ function loop(t){draw(t);if(vis&&!reduce)raf=requestAnimationFrame(loop)}
+ size();draw(0);
+ if(!reduce)raf=requestAnimationFrame(loop);
+ addEventListener('resize',()=>{size();draw(performance.now())});
+ cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;if(reduce)draw(0)});
+ cv.addEventListener('pointerleave',()=>{mx=my=-9999;if(reduce)draw(0)});
+ cv.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();rip.push({x:e.clientX-r.left,y:e.clientY-r.top,t:performance.now()})});
+ if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;cancelAnimationFrame(raf);if(vis&&!reduce)raf=requestAnimationFrame(loop)}).observe(cv);
+})();
+
+// hero fan
+const fanPicks=[D.puflandia.gift[1],D.codelandia.feed[0],D.softmir.feed[0],D.malibu.car[2],D.srt.az[0],D.enjoy.wall[0],D.codelandia.cyber[1]];
+const fanG=grp(fanPicks);
+const pos=[[-200,40,-14],[-130,-30,-8],[-60,20,-3],[0,-20,2],[70,30,7],[140,-25,11],[205,35,15]];
+document.getElementById('fan').innerHTML=fanPicks.map((o,i)=>`<div class="card" style="--r0:${(i-3)*2}deg;--x:${pos[i][0]}%;--y:${pos[i][1]}px;--r:${pos[i][2]}deg;z-index:${i===3?10:7-Math.abs(i-3)}" data-g="${fanG}" data-i="${i}">${img(o,'',false,'Seçilmiş iş')}</div>`).join('');
+// translate percentages to px relative to card width
+(function(){const f=document.getElementById('fan');const cards=[...f.children];const set=()=>{const w=cards[0].offsetWidth;const scale=f.offsetWidth<500?.55:1;cards.forEach((c,i)=>c.style.setProperty('--x',(pos[i][0]*w/100*scale*.42)+'px'))};set();addEventListener('resize',set);requestAnimationFrame(()=>setTimeout(()=>f.classList.add('open'),250))})();
+
+// marquee
+const names=CASES.map(c=>c.name).concat(['Turan Travel Agency','Calipso','Sumax Baku','Eurasian AI Forum','Robotzadə']);
+document.getElementById('mq').innerHTML=[...names,...names].map(n=>`<span>${esc(n)}</span>`).join('');
+
+// index
+document.getElementById('index').innerHTML=CASES.map((c,i)=>{const cover=(D[c.id].feed||D[c.id].wall||D[c.id].car||D[c.id].az||[])[0];return `<li><a href="#${c.id}" data-peek="${cover?cover.s:''}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${esc(c.name)}<span class="sw">${c.pal.slice(0,3).map(p=>`<i style="background:${p[0]}"></i>`).join('')}</span></span><span class="s">${esc(c.sector)}</span><span class="d">${esc(c.del)}</span><span class="y">${c.year}</span></a></li>`}).join('');
+const peek=document.getElementById('peek');
+document.querySelectorAll('.index a').forEach(a=>{a.addEventListener('mouseenter',()=>{peek.querySelector('img').src=a.dataset.peek;peek.classList.add('on')});a.addEventListener('mouseleave',()=>peek.classList.remove('on'));a.addEventListener('mousemove',e=>{peek.style.left=(e.clientX+140)+'px';peek.style.top=e.clientY+'px'})});
+
+// blocks
+function head(b){return `<div class="blk-h"><h3>${esc(b.h)}</h3><span>${esc(b.s||'')}</span></div>`}
+function phone(inner,extra=''){return `<div class="phone" ${extra}><div class="scr">${inner}</div></div>`}
+const R={
+ feed(c,b){const L=D[c.id][b.k];const g=grp(L);const sh=D.ig[c.id];const gs=grp([sh]);
+  const si=b.side||[0,1];
+  const side=si.map(i=>`<figure>${z(L,L[i],i,g,c.name+' post')}</figure>`).join('');
+  return `<div class="blk-h"><h3>Instagram profili</h3><span>@${esc(c.handle)} · real hesab</span></div><div class="feed">${phone(`<div class="igshot">${z([sh],sh,0,gs,c.name+' Instagram profili')}</div>`)}<div class="feed-side"><p class="feed-note">${esc(b.s||'')}</p>${side}</div></div>`},
+ stories(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return head(b)+`<div class="stories">${L.map((o,i)=>phone(`<div class="bars">${L.map((_,j)=>`<i style="${j<i?'background:#fff':''}">${''}</i>`).join('')}</div>${z(L,o,i,g,c.name+' story')}`)).join('')}</div>`},
+ strip(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return head(b)+`<div class="strip" tabindex="0" aria-label="Karusel, üfüqi sürüşdürün"><div class="row">${L.map((o,i)=>z(L,o,i,g,c.name+' karusel slaydı '+(i+1))).join('')}</div></div><div class="hint"><span>${L.length} slayd · davamlı panorama</span><span>Sürüşdürün →</span></div>`},
+ wall(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return head(b)+`<div class="wall ${b.cls||''}">${L.map((o,i)=>`<figure>${z(L,o,i,g,c.name)}</figure>`).join('')}</div>`},
+ panel(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return `<div class="panel" style="--pb:${b.pb};--pi:${b.pi}">${head(b)}<div class="sq">${L.map((o,i)=>z(L,o,i,g,c.name)).join('')}</div></div>`},
+ icons(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return head(b)+`<div class="icons">${L.map((o,i)=>`<div>${z(L,o,i,g,'İkon')}</div>`).join('')}</div>`},
+ compare(c,b){const A=D[c.id][b.a],B=D[c.id][b.b];
+  return head(b)+`<div class="cmp-row">${A.map((o,i)=>`<div class="cmp"><img src="${B[i].s}" loading="lazy" alt="2-ci versiya"><img class="before" src="${o.s}" loading="lazy" alt="1-ci versiya"><div class="handle"></div><span class="tag l">V1</span><span class="tag r">V2</span><input type="range" min="0" max="100" value="50" aria-label="Versiyaları müqayisə et" id="cmp-${c.id}-${i}"></div>`).join('')}</div>`},
+ langs(c,b){const S={az:D.srt.az,en:D.srt.en,ru:D.srt.ru};const gs={};for(const k in S)gs[k]=grp(S[k]);
+  const strip=k=>`<div class="row">${S[k].map((o,i)=>z(S[k],o,i,gs[k],'SRT karusel '+k)).join('')}</div>`;
+  return `<div class="blk-h"><h3>${esc(b.h)}</h3><div class="tabsw" role="group" aria-label="Dil">${['az','en','ru'].map((k,i)=>`<button type="button" data-l="${k}" aria-pressed="${i===0}">${k.toUpperCase()}</button>`).join('')}</div></div><div class="strip" id="srtstrip" tabindex="0">${strip('az')}</div><div class="hint"><span>${esc(b.s)} · 5 slayd</span><span>Sürüşdürün →</span></div><template id="srt-tpl">${['az','en','ru'].map(k=>`<div data-k="${k}">${strip(k)}</div>`).join('')}</template>`},
+ deck(c,b){const L=D[c.id][b.k];const g=grp(L);
+  return head(b)+`<div class="laptop" data-deck><div class="lid"><div class="scr">${L.map((o,i)=>`<img src="${o.s}" loading="lazy" alt="Slayd ${i+1}" class="zoom ${i===0?'on':''}" data-g="${g}" data-i="${i}">`).join('')}</div></div><div class="base"></div><div class="deck-ctl"><button type="button" data-d="-1" aria-label="Əvvəlki slayd">←</button><div class="dots">${L.map((_,i)=>`<i class="${i===0?'on':''}"></i>`).join('')}</div><button type="button" data-d="1" aria-label="Növbəti slayd">→</button></div></div>`},
+ desk(c,b){const L=D[c.id][b.k];const g=grp(L);
+  const P=[{l:'3%',t:'8%',w:'21%',r:-5},{l:'18%',t:'4%',w:'21%',r:3},{l:'33%',t:'11%',w:'21%',r:-2},{l:'57%',t:'4%',w:'38%',r:4},{l:'54%',t:'34%',w:'37%',r:-3},{l:'60%',t:'61%',w:'36%',r:2}];
+  return head(b)+`<div class="desk" style="--deskbg:${b.desk};min-height:clamp(420px,58vw,760px)">${L.map((o,i)=>`<div class="sheet" style="left:${P[i].l};top:${P[i].t};width:${P[i].w};transform:rotate(${P[i].r}deg);z-index:${i+1}">${z(L,o,i,g,'Çap materialı')}</div>`).join('')}</div>`},
+ photos(c,b){const L=D[c.id][b.k];const g=grp(L);return head(b)+`<div class="photos">${L.map((o,i)=>z(L,o,i,g,'Brend mokapı')).join('')}</div>`},
+ malibu(c,b){const Lg=D.malibu.logo,Pl=D.malibu.plans;const g1=grp(Lg),g2=grp(Pl);
+  return head(b)+`<div class="two"><div class="logo-tile">${z(Lg,Lg[0],0,g1,'Malibu Residence loqosu')}</div><div class="wall" style="columns:3 140px">${Pl.map((o,i)=>`<figure>${z(Pl,o,i,g2,'Mənzil planı')}</figure>`).join('')}</div></div>`}
+};
+document.getElementById('cases').innerHTML=CASES.map((c,i)=>`
+<section class="case" id="${c.id}" style="--cb:${c.cb};--ci:${c.ci};--ca:${c.ca}">
+ <div class="wrap">
+  <div class="c-head">
+   <div><div class="num">${String(i+1).padStart(2,'0')} / ${String(CASES.length).padStart(2,'0')}</div><h2>${esc(c.name)}</h2></div>
+   <div class="c-info"><p class="brief">${esc(c.brief)}</p>
+    <dl class="meta"><div><dt>Sahə</dt><dd>${esc(c.sector)}</dd></div><div><dt>Rol</dt><dd>${esc(c.role)}</dd></div><div><dt>İşlər</dt><dd>${esc(c.del)}</dd></div><div><dt>İl</dt><dd>${c.year}</dd></div></dl>
+    <div class="pal" aria-label="Rəng palitrası">${c.pal.map(p=>`<div><i style="background:${p[0]}"></i>${p[1]}<br>${p[0].toUpperCase()}</div>`).join('')}</div>
+   </div>
+  </div>
+  ${c.blocks.map(b=>`<div class="blk">${R[b.t](c,b)}</div>`).join('')}
+  <a class="next-case" href="#${CASES[(i+1)%CASES.length].id}"><span>Növbəti layihə</span><b>${esc(CASES[(i+1)%CASES.length].name)} →</b></a>
+ </div>
+</section>`).join('');
+
+// extra index rows
+document.getElementById('index').insertAdjacentHTML('beforeend',[
+ ['loqo-brendinq','Loqolar','Turan, Calipso, Sumax','Konsept, son variant, mokap, etiket','2026',D.logos.turan_p2],
+ ['video-ai','Video və AI','Reels, motion, AI reklam çarxları','12 video','2026',D.codelandia.feed[0]]
+].map((r,i)=>`<li><a href="#${r[0]}" data-peek="${r[5].s}"><span class="n">${String(CASES.length+i+1).padStart(2,'0')}</span><span class="t">${esc(r[1])}</span><span class="s">${esc(r[2])}</span><span class="d">${esc(r[3])}</span><span class="y">${r[4]}</span></a></li>`).join(''));
+document.querySelectorAll('.index a[href="#loqolar"],.index a[href="#video"]').forEach(a=>{a.addEventListener('mouseenter',()=>{peek.querySelector('img').src=a.dataset.peek;peek.classList.add('on')});a.addEventListener('mouseleave',()=>peek.classList.remove('on'));a.addEventListener('mousemove',e=>{peek.style.left=(e.clientX+140)+'px';peek.style.top=e.clientY+'px'})});
+
+// logos
+const LG=D.logos;
+const LOGOS=[
+ {n:'Turan Travel Agency',s:'Turizm agentliyi · 3 konsept və son variant',items:[['turan_p0','fit'],['turan_p1','fit'],['turan_p2','fit'],['turan_p3','w3 fit'],['turan_p4','w3 fit'],['turan_m1','w3'],['turan_m3','w3'],['turan_m4','w3'],['turan_m5','w3']]},
+ {n:'Calipso Pub Restaurant',s:'Pab-restoran · emblem, monoqram və altlıq mokapı',items:[['calipso_p0','fit'],['calipso_p1','fit'],['calipso_m','']]},
+ {n:'Sumax Baku',s:'Süd məhsulları · loqo və qatıq etiketi',items:[['sumax_logo','fit'],['sumax_label1','w4 fit'],['sumax_label2','w6']]}
+];
+document.getElementById('lgwrap').innerHTML=LOGOS.map(p=>{const its=p.items.filter(x=>LG[x[0]]);const L=its.map(x=>LG[x[0]]);const g=grp(L);
+ return `<div class="lg-proj"><div class="blk-h"><h3>${esc(p.n)}</h3><span>${esc(p.s)}</span></div><div class="lg-grid">${its.map((x,i)=>`<figure class="${x[1]}">${z(L,LG[x[0]],i,g,p.n+' loqo')}</figure>`).join('')}</div></div>`}).join('');
+
+// videos
+const VIDS=[
+ ['codelandia-ingilis','Codelandia','Korporativ ingilis dili · Reels',0,3],
+ ['codelandia-kiber','Codelandia','Kiber təhlükəsizlik · animasiyalı post',0,4,1],
+ ['puflandia-yeni-il','Puflandia','Yeni il Reels',0,2],
+ ['puflandia-santa-ai','Puflandia','Yeni il reklam çarxı',1,3],
+ ['puflandia-halloween','Puflandia','Halloween · Trick or Treat',0,3],
+ ['puflandia-jackpot','Puflandia','Rahatlığın JACKPOT-u',0,3],
+ ['puflandia-kolleksiya','Puflandia','Yeni kolleksiya',0,6],
+ ['puflandia-gencler','Puflandia','Gənclər günü · giveaway',0,3],
+ ['malibu-plan-3d','Malibu Residence','2D plandan 3D-yə',1,5],
+ ['malibu-walkthrough','Malibu Residence','Mənzil turu',1,3],
+ ['merkuri-telebe','Merkuri Təhsil','Yaz, sən də tələbə ol',0,4],
+ ['logo-motion','Loqo animasiyası','Motion',0,1.5]
+];
+document.getElementById('vgrid').innerHTML=VIDS.map(v=>`<div class="vcard">${phone(`<video class="${v[5]?'contain':''}" src="video/${v[0]}.mp4#t=${v[4]}" muted loop playsinline preload="metadata" aria-label="${esc(v[1]+' · '+v[2])}"></video><button type="button" class="snd" aria-label="Səsi aç">🔈</button>`)}<div><b>${esc(v[1])}</b>${v[3]?'<span class="ai">AI</span>':''}<br><span>${esc(v[2])}</span></div></div>`).join('');
+const vio='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.5}):null;
+document.querySelectorAll('#vgrid video').forEach(v=>{vio&&vio.observe(v)});
+document.querySelectorAll('#vgrid .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const turnOn=v.muted;document.querySelectorAll('#vgrid video').forEach(x=>x.muted=true);document.querySelectorAll('#vgrid .snd').forEach(x=>{x.textContent='🔈';x.setAttribute('aria-label','Səsi aç')});if(turnOn){v.muted=false;v.play().catch(()=>{});b.textContent='🔊';b.setAttribute('aria-label','Səsi bağla')}}));
+
+// posts page: every post from every brand, filterable
+(function(){
+ const SKIP=['deck','paper','photo','plans','logo'];
+ const all=[];const seen=new Set();
+ CASES.forEach(c=>{Object.entries(D[c.id]).forEach(([k,L])=>{if(SKIP.includes(k))return;L.forEach(o=>{if(seen.has(o.s))return;seen.add(o.s);all.push({o,b:c.id,n:c.name})})})});
+ const fl=document.getElementById('pfilter'),wall=document.getElementById('pwall');
+ const cnt=id=>all.filter(x=>!id||x.b===id).length;
+ fl.innerHTML=[['','Hamısı'],...CASES.map(c=>[c.id,c.name])].map(([id,n],i)=>`<button type="button" class="chip" data-b="${id}" aria-pressed="${i===0}">${esc(n)}<b>${cnt(id)}</b></button>`).join('');
+ function show(id){const L=all.filter(x=>!id||x.b===id);const g=grp(L.map(x=>x.o));
+  wall.innerHTML=L.map((x,i)=>`<figure>${z(null,x.o,i,g,x.n+' post')}</figure>`).join('')}
+ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.b)});
+ show('');
+})();
+
+// section views (chips open their own page)
+const VIEWS={
+ 'qrafik-dizayner':{t:'Qrafik dizayner',d:'Haqqımda: təcrübə, təhsil, sertifikatlar, süni intellekt və video bacarıqları, alətlər və dillər.'},
+ 'postlar':{t:'Postlar',d:'Bütün brendlər üçün hazırladığım postlar və story-lər bir yerdə. Brendə görə süzə, istənilən posta toxunub böyüdə bilərsiniz.'},
+ 'sosial-media':{t:'Sosial media',d:'8 brend üçün real Instagram profilləri, story, karusel, kampaniya və təqdimatlar.'},
+ 'loqo-brendinq':{t:'Loqo və brendinq',d:'Turan, Calipso və Sumax üçün loqolar, konseptlər və tətbiqlər.'},
+ 'video-ai':{t:'Video və AI',d:'Reels, motion və süni intellektlə yaradılmış reklam çarxları.'}
+};
+const vb=document.getElementById('viewbar');
+document.getElementById('vtabs').innerHTML=Object.entries(VIEWS).map(([k,v])=>`<a class="chip" href="#${k}">${esc(v.t)}</a>`).join('');
+const CASE_IDS=CASES.map(c=>c.id);
+const ALIAS={'':'home',top:'home',giris:'home',isler:'sosial-media',loqolar:'loqo-brendinq',video:'video-ai',haqqimda:'qrafik-dizayner'};
+let page=null;
+function route(initial){
+ const raw=decodeURIComponent(location.hash.slice(1));
+ if(raw==='elaqe'){const el=document.getElementById('elaqe');if(el&&!initial)el.scrollIntoView({behavior:'smooth'});if(page)return}
+ const k=ALIAS[raw]!==undefined?ALIAS[raw]:(raw==='elaqe'?'home':raw);
+ const isCase=CASE_IDS.includes(k);const key=(VIEWS[k]||isCase)?k:'home';
+ document.querySelectorAll('main>[data-sec]').forEach(s=>{const tags=s.dataset.sec.split(' ');
+  s.hidden=!(tags.includes('all')||tags.includes(key)||(isCase&&tags.includes('case')))});
+ document.querySelectorAll('#cases>.case').forEach(c=>c.hidden=isCase&&c.id!==key);
+ document.body.dataset.page=key;
+ if(key==='home'){vb.hidden=true}
+ else{
+  vb.hidden=false;const back=vb.querySelector('.back');
+  back.href=isCase?'#sosial-media':'#top';back.textContent=isCase?'← Bütün işlər':'← Ana səhifə';
+  vb.querySelector('.vh').hidden=isCase;
+  if(!isCase){document.getElementById('vtitle').textContent=VIEWS[key].t;document.getElementById('vdesc').textContent=VIEWS[key].d}
+  vb.querySelectorAll('.vtabs a').forEach(a=>{if(a.getAttribute('href')==='#'+(isCase?'sosial-media':key))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ }
+ const navKey=isCase?'sosial-media':key;
+ document.querySelectorAll('.nav nav a').forEach(a=>{if(a.getAttribute('href')==='#'+navKey)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ dispatchEvent(new Event('resize'));
+ const changed=page!==key;page=key;
+ if(raw==='giris'){document.getElementById('giris').scrollIntoView({behavior:initial?'instant':'smooth'})}
+ else if(raw==='elaqe'){if(initial)document.getElementById('elaqe').scrollIntoView()}
+ else if(changed||!initial)window.scrollTo({top:0,behavior:'instant'});
+}
+addEventListener('load',()=>{if(page!=='home'&&location.hash!=='#elaqe')setTimeout(()=>window.scrollTo({top:0,behavior:'instant'}),0)});
+addEventListener('hashchange',()=>route(false));route(true);
+
+// interactions
+document.querySelectorAll('.cmp input').forEach(r=>r.addEventListener('input',()=>r.parentElement.style.setProperty('--p',r.value+'%')));
+document.querySelectorAll('.tabsw button').forEach(bt=>bt.addEventListener('click',()=>{
+  bt.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===bt));
+  const t=document.getElementById('srt-tpl').content.querySelector(`[data-k="${bt.dataset.l}"]`);
+  const s=document.getElementById('srtstrip');s.innerHTML=t.innerHTML;s.scrollLeft=0;}));
+document.querySelectorAll('[data-deck]').forEach(dk=>{const ims=[...dk.querySelectorAll('.scr img')],dots=[...dk.querySelectorAll('.dots i')];let k=0,tm;
+  const go=n=>{ims[k].classList.remove('on');dots[k].classList.remove('on');k=(n+ims.length)%ims.length;ims[k].classList.add('on');dots[k].classList.add('on')};
+  const auto=()=>{clearInterval(tm);tm=setInterval(()=>go(k+1),3800)};
+  dk.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{go(k+ +b.dataset.d);auto()}));auto();});
+
+// lightbox
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),cnt=lb.querySelector('.cnt');let cur={g:null,i:0};
+function show(){const L=GROUPS[cur.g];lbi.src=L[cur.i];cnt.textContent=(cur.i+1)+' / '+L.length}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-g]');if(!t||lb.contains(t))return;
+  if(t.closest('.strip')&&t.closest('.strip').dataset.drag==='1')return;
+  cur={g:t.dataset.g,i:+t.dataset.i};show();lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.x').focus()});
+const close=()=>{lb.hidden=true;document.body.style.overflow=''};
+const step=d=>{const L=GROUPS[cur.g];cur.i=(cur.i+d+L.length)%L.length;show()};
+lb.querySelector('.x').onclick=close;lb.querySelector('.p').onclick=()=>step(-1);lb.querySelector('.nx').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+// copy
+document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('nazringraph@gmail.com');b.textContent='Kopyalandı'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById('addr'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Seçildi, Ctrl+C basın'}setTimeout(()=>b.textContent='E-poçtu kopyala',2200)});
+</script>
+</body></html>
