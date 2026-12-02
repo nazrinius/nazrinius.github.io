@@ -68,6 +68,33 @@ body[data-page="sosial-media"] #isler .sec-head{display:none}
 .pfilter button::after{content:none}
 .pfilter button b{font-weight:500;opacity:.55;margin-left:4px;font-variant-numeric:tabular-nums}
 .pfilter button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:40px}
+.pager button{min-width:44px;height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--fg);cursor:pointer;font-weight:600;font-variant-numeric:tabular-nums;transition:background .2s,color .2s,border-color .2s}
+.pager button:hover:not(:disabled){border-color:var(--fg)}
+.pager button[aria-current="page"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager .gap{color:var(--muted);padding:0 2px}
+.pager .info{flex-basis:100%;text-align:center;color:var(--muted);font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+.teasers{padding-block:90px 10px}
+.teasers .wrap{display:grid;gap:90px}
+.tz{display:grid;gap:22px}
+.tz-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.tz-h h2{font-size:clamp(30px,4.4vw,60px);letter-spacing:-.04em;line-height:.95}
+.tz-h p{margin:6px 0 0;color:var(--muted);max-width:46ch}
+.more{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;border:1px solid var(--fg);border-radius:999px;padding:10px 18px;white-space:nowrap;transition:background .25s,color .25s}
+.more:hover{background:var(--fg);color:var(--bg)}
+.tz-posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tz-posts figure{margin:0;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px -18px rgba(0,0,0,.45);transition:transform .35s}
+.tz-posts figure:hover{transform:translateY(-6px)}
+.tz-posts img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tz-stories{display:flex;gap:22px;overflow-x:auto;padding:6px 4px 24px;scrollbar-width:thin}
+.tz-stories .phone{--w:200px}
+.tz-stories .scr img{width:100%;height:100%;object-fit:cover}
+.tz-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tz-logos figure{margin:0;border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:1;border:1px solid var(--line)}
+.tz-logos img{width:100%;height:100%;object-fit:contain;padding:8%}
+.tz-logos figure.cover img{object-fit:cover;padding:0}
+@media (max-width:760px){.tz-posts,.tz-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* nav */
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
@@ -400,6 +427,10 @@ body[data-page="sosial-media"] #isler .sec-head{display:none}
   </section>
 
   <div class="marquee" aria-hidden="true" data-sec="home"><div class="track" id="mq"></div></div>
+
+  <section class="teasers" id="secmeler" data-sec="home">
+    <div class="wrap" id="teasers"></div>
+  </section>
 
   <section id="isler" data-sec="home sosial-media">
     <div class="wrap">
@@ -753,10 +784,24 @@ document.querySelectorAll('#vgrid .snd').forEach(b=>b.addEventListener('click',(
  const fl=document.getElementById('pfilter'),wall=document.getElementById('pwall');
  const cnt=id=>all.filter(x=>!id||x.b===id).length;
  fl.innerHTML=[['','Hamısı'],...CASES.map(c=>[c.id,c.name])].map(([id,n],i)=>`<button type="button" class="chip" data-b="${id}" aria-pressed="${i===0}">${esc(n)}<b>${cnt(id)}</b></button>`).join('');
- function show(id){const L=all.filter(x=>!id||x.b===id);const g=grp(L.map(x=>x.o));
-  wall.innerHTML=L.map((x,i)=>`<figure>${z(null,x.o,i,g,x.n+' post')}</figure>`).join('')}
- fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.b)});
- show('');
+ // pagination: 24 posts per page, numbered pages with gaps, resets when the brand filter changes
+ const PER=24;let cur='',pg=1,L=[],g=null;
+ const pager=document.createElement('nav');pager.className='pager';pager.setAttribute('aria-label','Postların səhifələri');wall.after(pager);
+ function pageList(n,p){if(n<=7)return Array.from({length:n},(_,i)=>i+1);
+  const s=new Set([1,n,p-1,p,p+1]);if(p<=3){s.add(2);s.add(3);s.add(4)}if(p>=n-2){s.add(n-1);s.add(n-2);s.add(n-3)}
+  const a=[...s].filter(x=>x>=1&&x<=n).sort((x,y)=>x-y),out=[];a.forEach((x,i)=>{if(i&&x-a[i-1]>1)out.push('…');out.push(x)});return out}
+ function render(){const n=Math.max(1,Math.ceil(L.length/PER));pg=Math.min(Math.max(1,pg),n);const from=(pg-1)*PER;
+  wall.innerHTML=L.slice(from,from+PER).map((x,i)=>`<figure>${z(null,x.o,from+i,g,x.n+' post')}</figure>`).join('');
+  pager.hidden=n<2;
+  pager.innerHTML=`<button type="button" data-p="${pg-1}" ${pg===1?'disabled':''} aria-label="Əvvəlki səhifə">←</button>`+
+   pageList(n,pg).map(x=>x==='…'?'<span class="gap" aria-hidden="true">…</span>':`<button type="button" data-p="${x}" ${x===pg?'aria-current="page"':''} aria-label="Səhifə ${x}">${x}</button>`).join('')+
+   `<button type="button" data-p="${pg+1}" ${pg===n?'disabled':''} aria-label="Növbəti səhifə">→</button>`+
+   `<span class="info">${from+1}-${Math.min(from+PER,L.length)} / ${L.length} post · səhifə ${pg}/${n}</span>`}
+ function show(id,page){cur=id;L=all.filter(x=>!id||x.b===id);g=grp(L.map(x=>x.o));pg=page||1;render()}
+ pager.addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b||b.disabled)return;pg=+b.dataset.p;render();
+  const y=fl.getBoundingClientRect().top+scrollY-90;window.scrollTo({top:y,behavior:'smooth'})});
+ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show(b.dataset.b,1)});
+ show('',1);
 })();
 
 // section views (chips open their own page)
@@ -798,6 +843,23 @@ function route(initial){
  else if(changed||!initial)window.scrollTo({top:0,behavior:'instant'});
 }
 addEventListener('load',()=>{if(page!=='home'&&location.hash!=='#elaqe')setTimeout(()=>window.scrollTo({top:0,behavior:'instant'}),0)});
+// home teasers: a few posts, stories, logos and videos, each linking to its full page
+(function(){
+ const pick=(L,n)=>L.slice(0,n);
+ const posts=[D.puflandia.gift[1],D.codelandia.feed[0],D.softmir.feed[0],D.malibu.camp[0],D.srt.az[0],D.interedu.wall[3],D.merkuri.feed[3],D.enjoy.wall[0]].filter(Boolean);
+ const stories=[...pick(D.codelandia.stories,3),...pick(D.softmir.pstory,2)].filter(Boolean);
+ const logos=[['turan_p2',''],['calipso_p0',''],['sumax_logo',''],['turan_m3','cover']].filter(x=>D.logos[x[0]]);
+ const vids=VIDS.filter(v=>['puflandia-yeni-il','malibu-plan-3d','codelandia-ingilis','puflandia-santa-ai'].includes(v[0]));
+ const gP=grp(posts),gS=grp(stories),gL=grp(logos.map(x=>D.logos[x[0]]));
+ const head=(h,p,href,label)=>`<div class="tz-h"><div><h2>${h}</h2><p>${p}</p></div><a class="more" href="${href}">${label} →</a></div>`;
+ document.getElementById('teasers').innerHTML=
+  `<div class="tz">${head('Postlar','8 brend üçün hazırladığım postlardan seçmələr.','#postlar','Bütün postlar')}<div class="tz-posts">${posts.map((o,i)=>`<figure>${z(null,o,i,gP,'Post')}</figure>`).join('')}</div></div>`+
+  `<div class="tz">${head('Story-lər','Telefon ekranı üçün 9:16 formatında seriyalar.','#sosial-media','Brend səhifələri')}<div class="tz-stories">${stories.map((o,i)=>phone(`<div class="bars">${stories.map(()=>'<i></i>').join('')}</div>${z(null,o,i,gS,'Story')}`)).join('')}</div></div>`+
+  `<div class="tz">${head('Loqolar','Konsept, son variant və real tətbiq.','#loqo-brendinq','Bütün loqolar')}<div class="tz-logos">${logos.map((x,i)=>`<figure class="${x[1]}">${z(null,D.logos[x[0]],i,gL,'Loqo')}</figure>`).join('')}</div></div>`+
+  `<div class="tz">${head('Video və AI','Reels, motion və süni intellektlə hazırlanan reklam çarxları.','#video-ai','Bütün videolar')}<div class="vgrid">${vids.map(v=>`<div class="vcard">${phone(`<video class="${v[5]?'contain':''}" src="video/${v[0]}.mp4#t=${v[4]}" muted loop playsinline preload="metadata" aria-label="${esc(v[1]+' · '+v[2])}"></video>`)}<div><b>${esc(v[1])}</b>${v[3]?'<span class="ai">AI</span>':''}<br><span>${esc(v[2])}</span></div></div>`).join('')}</div></div>`;
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.play().catch(()=>{});else e.target.pause()}),{threshold:.5});document.querySelectorAll('#teasers video').forEach(v=>io.observe(v))}
+})();
+
 addEventListener('hashchange',()=>route(false));route(true);
 
 // interactions
